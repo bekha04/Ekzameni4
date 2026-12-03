@@ -15,8 +15,31 @@ a {
     color: inherit;
 }
 
-img {
-    display: block;
+.social {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.social a {
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid #dcdbe9;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #5b4df5;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.social a:hover {
+  background-color: #5b4df5;
+  border-color: #5b4df5;
+  color: #ffffff;
 }
 
 .wrap {
@@ -42,7 +65,7 @@ h2 {
     display: none;
 }
 
-/* ШАПКА */
+
 .top {
     height: 80px;
     background-color: #ffffff;
